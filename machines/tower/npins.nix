@@ -21,12 +21,4 @@ in
   environment.etc = {
     "nixos/nixpkgs".source = builtins.storePath pkgs.path;
   };
-
-  nixpkgs.overlays = [
-    (final: prev: {
-      pi-coding-agent =
-        final.callPackage (import "${sources.nixpkgs-unstable}/pkgs/by-name/pi/pi-coding-agent/package.nix")
-          { };
-    })
-  ];
 }
