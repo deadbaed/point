@@ -65,12 +65,12 @@
       "url": "https://github.com/nix-darwin/nix-darwin/archive/d31953cf55f9027a56e9be938daf5db8c5655663.tar.gz",
       "hash": "sha256-53jIZEWNh96irEXhsMZFoNhLJgGSU3nYl1i4wFQHAsU="
     },
-    "nixos-26.05": {
+    "nixos-26.11": {
       "type": "Channel",
-      "name": "nixos-26.05",
-      "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.15522.8c5f4a7eea85/nixexprs.tar.xz",
-      "hash": "sha256-DsBQeSnGpnsa21R1qpsYawMA/PGbRDlV4y7VXYTH5xs="
+      "name": "nixos-26.11",
+      "artifact": "nixexprs.tar.zst",
+      "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.937.dd3cfcafd316/nixexprs.tar.zst",
+      "hash": "sha256-kTFKIqEYYC5XSV9vsMic8DpG/0cu+c0KPrglSt/AA0E="
     },
     "nixpkgs-26.05-darwin": {
       "type": "Channel",

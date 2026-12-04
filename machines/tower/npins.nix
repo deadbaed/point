@@ -6,7 +6,7 @@
 
 let
   sources = import ../../npins;
-  pkgs = import sources."nixos-26.05" { };
+  pkgs = import sources."nixos-26.11" { };
 in
 # thank you https://piegames.de/dumps/pinning-nixos-with-npins-revisited/
 {

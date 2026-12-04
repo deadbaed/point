@@ -10,7 +10,7 @@ let
       overlays = [ ];
     };
 
-  pkgs-x86-64-linux = mkNixpkgs "x86_64-linux" sources."nixos-26.05";
+  pkgs-x86-64-linux = mkNixpkgs "x86_64-linux" sources."nixos-26.11";
   nixpkgs-path = {
     nix.nixPath = [ "nixpkgs=${builtins.storePath pkgs-x86-64-linux.path}" ];
   };

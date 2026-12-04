@@ -3,7 +3,7 @@
 requires npins >= 0.4
 
 ```shell
-export CURRENT_NIXOS_CHANNEL=nixos-26.05
+export CURRENT_NIXOS_CHANNEL=nixos-26.11
 nixos-rebuild switch -I nixpkgs=$(npins get-path $CURRENT_NIXOS_CHANNEL) -I nixos-config=nixos/tower/configuration.nix
 ```
 
