@@ -72,13 +72,6 @@
       "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.15522.8c5f4a7eea85/nixexprs.tar.xz",
       "hash": "sha256-DsBQeSnGpnsa21R1qpsYawMA/PGbRDlV4y7VXYTH5xs="
     },
-    "nixos-26.05-small": {
-      "type": "Channel",
-      "name": "nixos-26.05-small",
-      "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixos/26.05-small/nixos-26.05.15573.443996469945/nixexprs.tar.xz",
-      "hash": "sha256-Ckyi2oGlAehuryfqKeny1tu/pyHMgVVZixg+vkHXHGU="
-    },
     "nixpkgs-26.05-darwin": {
       "type": "Channel",
       "name": "nixpkgs-26.05-darwin",
