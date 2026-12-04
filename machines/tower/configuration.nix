@@ -74,20 +74,8 @@
   programs.niri.enable = true; # for gdm entry only, configured with home manager
   services.gnome.evolution-data-server.enable = true;
 
-  # Graphical boot
-  boot = {
-    plymouth.enable = true;
-    consoleLogLevel = 3;
-    initrd.verbose = false;
-    initrd.systemd.enable = true;
-    kernelParams = [
-      "quiet"
-      "splash"
-      "boot.shell_on_fail"
-      "udev.log_priority=3"
-      "rd.systemd.show_status=auto"
-    ];
-  };
+  # TUI boot
+  services.bootvine.enable = true;
 
   # No automatic sleep after 15 mins
   systemd.sleep.settings.Sleep = {
