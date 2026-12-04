@@ -879,6 +879,8 @@ for _, lspName in ipairs({
   "ruff",
   "sourcekit", -- swift
   "beancount",
+  "gopls",
+  "bashls",
 }) do
   vim.lsp.enable(lspName)
 end
