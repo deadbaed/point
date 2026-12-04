@@ -33,6 +33,9 @@ in
 
       home.packages = with pkgs; [
         firefox
+        pi-coding-agent
+        mumble
+        gelly
       ];
     };
 }
