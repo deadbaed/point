@@ -59,11 +59,11 @@
         "owner": "nix-darwin",
         "repo": "nix-darwin"
       },
-      "branch": "nix-darwin-26.05",
+      "branch": "nix-darwin-26.11",
       "submodules": false,
-      "revision": "d31953cf55f9027a56e9be938daf5db8c5655663",
-      "url": "https://github.com/nix-darwin/nix-darwin/archive/d31953cf55f9027a56e9be938daf5db8c5655663.tar.gz",
-      "hash": "sha256-53jIZEWNh96irEXhsMZFoNhLJgGSU3nYl1i4wFQHAsU="
+      "revision": "79e0e2699ae38a02a723a8e845582281af79ba36",
+      "url": "https://github.com/nix-darwin/nix-darwin/archive/79e0e2699ae38a02a723a8e845582281af79ba36.tar.gz",
+      "hash": "sha256-rL+LM0aPvpwlayCez0zAubzyTWYMXF7yGZdAS7H6qOk="
     },
     "nixos-26.11": {
       "type": "Channel",
@@ -72,12 +72,12 @@
       "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.937.dd3cfcafd316/nixexprs.tar.zst",
       "hash": "sha256-kTFKIqEYYC5XSV9vsMic8DpG/0cu+c0KPrglSt/AA0E="
     },
-    "nixpkgs-26.05-darwin": {
+    "nixpkgs-26.11": {
       "type": "Channel",
-      "name": "nixpkgs-26.05-darwin",
-      "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixpkgs/26.05-darwin/nixpkgs-darwin-26.05pre1019856.38ecf12a3830/nixexprs.tar.xz",
-      "hash": "sha256-irFttyjkoj1hhpJIwreyfD4evKJ53vnsPvyFPB1DW0E="
+      "name": "nixpkgs-26.11",
+      "artifact": "nixexprs.tar.zst",
+      "url": "https://releases.nixos.org/nixpkgs/26.11/nixpkgs-26.11pre1130556.a9fa3df91879/nixexprs.tar.zst",
+      "hash": "sha256-5RCZlbjoK8oUQgaTdc1FZdjNvvrT9RgpVYkoboAKxk8="
     },
     "nixpkgs-unstable": {
       "type": "Channel",

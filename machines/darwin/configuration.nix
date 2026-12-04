@@ -18,15 +18,12 @@ in
 
   # Attempt to kill channels
   # Thank you to https://jade.fyi/blog/pinning-nixos-with-npins/
-  nixpkgs.flake.source = sources."nixpkgs-26.05-darwin";
+  nixpkgs.flake.source = sources."nixpkgs-26.11";
 
   nixpkgs.overlays = [
     (final: prev: {
       mactrix =
         final.callPackage (import "${sources.nixpkgs-unstable}/pkgs/by-name/ma/mactrix/package.nix")
-          { };
-      pi-coding-agent =
-        final.callPackage (import "${sources.nixpkgs-unstable}/pkgs/by-name/pi/pi-coding-agent/package.nix")
           { };
     })
   ];
@@ -34,7 +31,7 @@ in
   nix = {
     channel.enable = false;
     nixPath = [
-      "nixpkgs=${sources."nixpkgs-26.05-darwin"}"
+      "nixpkgs=${sources."nixpkgs-26.11"}"
       "darwin=${sources.nix-darwin}"
       "home-manager=${sources.home-manager}"
       "darwin-config=/Users/phil/point/machines/darwin/configuration.nix"
