@@ -5,7 +5,6 @@
 {
   home.packages = with pkgs; [
     gpu-screen-recorder
-    networkmanagerapplet
   ];
 
   programs.noctalia = {

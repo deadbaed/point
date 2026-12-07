@@ -12,6 +12,7 @@
     xwayland-satellite
     xdg-desktop-portal
     xdg-desktop-portal-wlr
+    brightnessctl
   ];
   services.polkit-gnome.enable = true;
   services.playerctld.enable = true;
