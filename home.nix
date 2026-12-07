@@ -4,8 +4,8 @@ let
   catppuccin-bat = sources.catppuccin-bat;
   catppuccin-lsd = sources.catppuccin-lsd;
 
-  isDarwin = pkgs.stdenv.isDarwin;
-  isLinux = pkgs.stdenv.isLinux;
+  isDarwin = pkgs.stdenv.hostPlatform.isDarwin;
+  isLinux = pkgs.stdenv.hostPlatform.isLinux;
 in
 {
   # This value determines the Home Manager release that your configuration is
