@@ -132,10 +132,16 @@ in
 
         # --- UX niceties ----------------------------------------------------
         "general.smoothScroll" = true;
-        "intl.accept_languages" = "en-US,en";
+        "intl.accept_languages" = "en-US,en,fr-FR,fr,ru-RU,ru";
         "browser.download.useDownloadDir" = false; # always ask where to save
         "full-screen-api.warning.delay" = 0;
         "media.autoplay.blocking_policy" = 2; # block autoplay with sound
+
+        # --- Translations ---------------------------------------------------
+        # Never offer auto-translation for these languages (comma-separated language codes)
+        "browser.translations.neverTranslateLanguages" = "en,fr,ru";
+        # Don't auto-popup the translation bar on pages in translatable languages
+        "browser.translations.automaticallyPopup" = false;
       };
 
       bookmarks = {
