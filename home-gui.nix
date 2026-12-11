@@ -17,11 +17,24 @@ in
     with pkgs;
     [
       localsend
+      tor-browser
+      resources
+      opencloud-desktop
+      opencloud-desktop-shell-integration-resources
+      trgui-ng
+      telegram-desktop
     ]
     ++ (
       if isLinux then
+        with pkgs;
         [
-          pkgs.bitwarden-desktop
+          bitwarden-desktop
+          wl-clipboard
+          rufin
+          fractal
+          fluffychat
+          zulip
+          gajim
         ]
       else
         [

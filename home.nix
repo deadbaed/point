@@ -287,6 +287,7 @@ in
     jjui # jj user interface
     nix-output-monitor # pretty nix builds
     jless # nice json viewer
+    pi-coding-agent # llm
 
     # rust utils
     cargo-audit

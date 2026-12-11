@@ -2,7 +2,12 @@
 # your system. Help is available in the configuration.nix(5) man page, on
 # https://search.nixos.org/options and in the NixOS manual (`nixos-help`).
 
-{ config, lib, pkgs, ... }:
+{
+  config,
+  lib,
+  pkgs,
+  ...
+}:
 
 {
   imports = [
@@ -42,9 +47,6 @@
   # Enable the X11 windowing system.
   # services.xserver.enable = true;
 
-
-  
-
   # Configure keymap in X11
   # services.xserver.xkb.layout = "us";
   # services.xserver.xkb.options = "eurosign:e,caps:escape";
@@ -66,7 +68,11 @@
   # Define a user account. Don't forget to set a password with ‘passwd’.
   users.users.phil = {
     isNormalUser = true;
-    extraGroups = [ "wheel" "networkmanager" "libvirtd" ]; # Enable ‘sudo’ for the user.
+    extraGroups = [
+      "wheel"
+      "networkmanager"
+      "libvirtd"
+    ];
     packages = with pkgs; [ ];
   };
 
@@ -95,9 +101,6 @@
   services.desktopManager.gnome.enable = true;
   programs.niri.enable = true; # for gdm entry only, configured with home manager
   services.gnome.evolution-data-server.enable = true;
-
-
-  
 
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.
@@ -143,4 +146,3 @@
   system.stateVersion = "26.11"; # Did you read the comment?
 
 }
-
