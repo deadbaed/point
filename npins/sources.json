@@ -61,9 +61,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "b477e688fdb29844e805cc87dd2417875fbdb853",
-      "url": "https://github.com/nix-community/home-manager/archive/b477e688fdb29844e805cc87dd2417875fbdb853.tar.gz",
-      "hash": "sha256-oTnQZxyHhr3Gi29Qv6jkeM8pAI1H3qezzf3M7te2+pQ="
+      "revision": "24e60be4c1e46ad242ef55631be1eabcb5f4065e",
+      "url": "https://github.com/nix-community/home-manager/archive/24e60be4c1e46ad242ef55631be1eabcb5f4065e.tar.gz",
+      "hash": "sha256-QaGnMLLsQ5OAAZmbvCPVN3gzJbgQKctlXnc/ObujPvY="
     },
     "nix-darwin": {
       "type": "Git",
@@ -94,16 +94,16 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "d01179ea63a945e81e344e3468c4d5964e89d329",
-      "url": "https://github.com/nix-community/nixos-apple-silicon/archive/d01179ea63a945e81e344e3468c4d5964e89d329.tar.gz",
-      "hash": "sha256-dLP4uZMJCgJ/byq+RKdTZ1aaAoEjT6Qxm1qIAdG0nAo="
+      "revision": "63771ad9cbd476931681191c1b93cd9a8a497dc0",
+      "url": "https://github.com/nix-community/nixos-apple-silicon/archive/63771ad9cbd476931681191c1b93cd9a8a497dc0.tar.gz",
+      "hash": "sha256-ySWPcZcaWwSUdafcwrCO8x1rxhLdbRDPoeABilmq4f0="
     },
     "nixos-unstable": {
       "type": "Channel",
       "name": "nixos-unstable",
       "artifact": "nixexprs.tar.zst",
-      "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1133805.c555305170f8/nixexprs.tar.zst",
-      "hash": "sha256-F5k2iGWFHyuGmoT591I+1h26ZbdInh3jETd62cCn8W4="
+      "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1139489.a349d4b3ce42/nixexprs.tar.zst",
+      "hash": "sha256-/BtPGTioJrhfoKmAmXocXl74Wx/yhWGm0HCiJ/Fvmmk="
     },
     "nixpkgs-26.11": {
       "type": "Channel",
