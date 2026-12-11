@@ -118,13 +118,6 @@ require("lazy").setup({
         showBlankVirtLine = false,
       },
     },
-    { -- install treesitter queries parsers
-      -- :TSManager
-      "romus204/tree-sitter-manager.nvim",
-      opts = {
-        auto_install = true,
-      },
-    },
     { -- syntax context
       "nvim-treesitter/nvim-treesitter-context",
       opts = {
