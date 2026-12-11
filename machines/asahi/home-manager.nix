@@ -17,6 +17,9 @@ in
   # home-manager
   home-manager.useGlobalPkgs = true;
   home-manager.useUserPackages = true;
+
+  nixpkgs.config.allowUnfreePredicate = pkg: builtins.elem (lib.getName pkg) [ "improved-tube" ];
+
   home-manager.users.phil =
     { config, pkgs, ... }:
     {

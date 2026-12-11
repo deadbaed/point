@@ -118,6 +118,19 @@
       "artifact": "nixexprs.tar.xz",
       "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1133810.478c8314389e/nixexprs.tar.xz",
       "hash": "sha256-Nk+eBvdls+yiU9jMbA5oNgWcqnMhd3heBx+e1hha4UI="
+    },
+    "nur": {
+      "type": "Git",
+      "repository": {
+        "type": "GitHub",
+        "owner": "nix-community",
+        "repo": "NUR"
+      },
+      "branch": "main",
+      "submodules": false,
+      "revision": "63ec84d94747cc646a90bb7d31348f0a53ba771d",
+      "url": "https://github.com/nix-community/NUR/archive/63ec84d94747cc646a90bb7d31348f0a53ba771d.tar.gz",
+      "hash": "sha256-+yp5ZShaL10+nsJQlNkrADigIq2R8/bkfZra44W+KD4="
     }
   },
   "version": 8
