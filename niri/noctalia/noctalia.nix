@@ -11,4 +11,9 @@
     enable = true;
     settings = ./config.toml;
   };
+
+  home.file."avatar" = {
+    target = ".face";
+    source = ../../avatar.png;
+  };
 }

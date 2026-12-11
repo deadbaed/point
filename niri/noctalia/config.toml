@@ -1,36 +1,37 @@
 [bar]
-order = [ "default", "additional-info" ]
-
-    [bar.additional-info]
-    center = []
-    enabled = true
-    end = [ "bar", "airpods", "widget", "lock_keys", "privacy" ]
-    margin_ends = 0
-    position = "bottom"
-    radius = 0
-    start = [ "cpu", "temp", "ram", "gpu", "vram", "sysmon", "network_rx", "network_tx" ]
-    widget_spacing = 24
+order = [ "default" ]
 
     [bar.default]
     background_opacity = 0.80
     center = []
     end = [
         "media",
-        "tray",
         "notifications",
         "clipboard",
+        "system_monitor",
         "network",
         "bluetooth",
         "volume",
         "brightness",
         "battery",
+        "qrcode",
         "recorder",
+        "niri-displays",
         "keyboard_layout",
         "control-center",
-        "session"
+        "session",
+        "lock_keys",
+        "privacy"
     ]
-    start = [ "workspaces", "clock", "active_window" ]
+    margin_ends = 0
+    start = [ "workspaces", "clock", "active_window", "tray" ]
     widget_spacing = 12
+
+        [bar.default.monitor.eDP-1]
+        thickness = 42
+
+[bluetooth]
+connection_notifications = true
 
 [calendar]
 enabled = true
@@ -78,88 +79,24 @@ auto_locate = true
 
 [lockscreen]
 blur_intensity = 0.0
+dnd = true
 transition_duration = 1000
 
 [lockscreen_widgets]
-enabled = true
+enabled = false
 schema_version = 2
-widget_order = [ "lockscreen-login-box", "lockscreen-widget-0000000000000001", "lockscreen-widget-0000000000000002" ]
-
-    [lockscreen_widgets.grid]
-    cell_size = 64
-    major_interval = 4
-    visible = true
-
-    [lockscreen_widgets.widget."lockscreen-login-box"]
-    box_height = 196.0
-    box_width = 810.0
-    cx = 1280.0
-    cy = 1138.0
-    placement_height = 1440.0
-    placement_width = 2560.0
-    rotation = 0.0
-    type = "login_box"
-
-        [lockscreen_widgets.widget."lockscreen-login-box".settings]
-        background_color = "surface_container"
-        background_opacity = 0.88
-        background_radius = 12.0
-        center_password_text = true
-        input_opacity = 1.0
-        input_radius = 6.0
-        layout = "regular"
-        show_caps_lock = true
-        show_keyboard_layout = true
-        show_login_button = true
-        show_media = true
-        show_password_reveal = true
-        show_session_buttons = true
-        show_unlock_hint = true
-        show_weather = true
-
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
-    box_height = 192.0
-    box_width = 576.0
-    cx = 1280.0
-    cy = 720.0
-    placement_height = 1440.0
-    placement_width = 2560.0
-    rotation = 0.0
-    type = "clock"
-
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
-        center_text = true
-        format = "{:%H:%M:%S}"
-
-    [lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
-    box_height = 0.0
-    box_width = 0.0
-    cx = 1280.0
-    cy = 464.0
-    placement_height = 1440.0
-    placement_width = 2560.0
-    rotation = 0.0
-    type = "sticker"
-
-        [lockscreen_widgets.widget.lockscreen-widget-0000000000000002.settings]
-        background = true
-        image_path = "/home/phil/.face"
-        opacity = 1.0
 
 [nightlight]
 enabled = true
+
+[osd]
+position = "top_right"
 
 [plugin_settings."noctalia/screen_recorder"]
 audio_source = "none"
 
 [plugins]
-enabled = [
-    "noctalia/screen_recorder",
-    "harveywuk/airpods",
-    "raycursive/niri-displays",
-    "yocraft/qrcode",
-    "elijaharch/wl-screen-mirror",
-]
+enabled = [ "noctalia/screen_recorder", "raycursive/niri-displays", "yocraft/qrcode" ]
 
 [shell]
 date_format = "%A, %F"
@@ -177,6 +114,9 @@ time_format = "{:%H:%M:%S}"
     [shell.panel]
     open_near_click_control_center = true
     open_near_click_session = true
+
+    [shell.screenshot]
+    append_mode_suffix = false
 
     [shell.session]
     show_shortcuts = false
@@ -238,10 +178,9 @@ enabled = false
 [widget.active_window]
 title_scroll = "on_hover"
 
-[widget.airpods]
-type = "harveywuk/airpods:airpods"
-
-[widget.bar]
+[widget.niri-displays]
+enable_scroll = false
+show_resolution = false
 type = "raycursive/niri-displays:bar"
 
 [widget.clock]
@@ -250,13 +189,10 @@ format = "{:%A %F %H:%M:%S}"
 [widget.control-center]
 glyph = "tool"
 
-[widget.cpu]
-visualization = "graph"
-
-[widget.gpu]
-stat = "gpu_usage"
-type = "sysmon"
-visualization = "graph"
+[widget.lock_keys]
+display = "full"
+hide_when_off = true
+show_scroll_lock = true
 
 [widget.media]
 title_scroll = "on_hover"
@@ -265,24 +201,20 @@ title_scroll = "on_hover"
 show_vpn_label = true
 vpn_status = "both"
 
-[widget.network_rx]
-visualization = "none"
-
-[widget.network_tx]
-visualization = "none"
-
 [widget.privacy]
+hide_inactive = true
 icon_spacing = 8
-
-[widget.ram]
-visualization = "graph"
 
 [widget.recorder]
 type = "noctalia/screen_recorder:recorder"
 
-[widget.sysmon]
-stat = "disk_free"
-visualization = "none"
+[widget.system_monitor]
+glyph = "heart-rate-monitor"
+tooltip = "System Monitor"
+type = "custom_button"
+
+    [widget.system_monitor.actions]
+    left = "panel-toggle control-center system"
 
 [widget.taskbar]
 group_by_workspace = true
@@ -291,14 +223,10 @@ show_window_title = true
 
 [widget.tray]
 drawer = false
+hide_passive = false
 match_adjacent_spacing = true
 
-[widget.vram]
-custom_label = "VRAM"
-stat = "gpu_vram_used"
-type = "sysmon"
-
-[widget.widget]
+[widget.qrcode]
 type = "yocraft/qrcode:widget"
 
 [widget.workspaces]

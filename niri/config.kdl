@@ -401,7 +401,6 @@ binds {
     Mod+T hotkey-overlay-title="Open a Terminal" { spawn "ghostty"; }
 
     Mod+D hotkey-overlay-title="Launcher" { spawn-sh "noctalia msg panel-toggle launcher"; }
-    Mod+B hotkey-overlay-title="Toggle additional bar" { spawn-sh "noctalia msg bar-toggle additional-info"; }
     Mod+Alt+L hotkey-overlay-title="Lock the screen" { spawn-sh "noctalia msg session lock"; }
     Mod+S hotkey-overlay-title="Control center" { spawn-sh "noctalia msg panel-toggle control-center"; }
     Mod+Shift+Comma hotkey-overlay-title="Shell settings" { spawn-sh "noctalia msg settings-toggle"; }
