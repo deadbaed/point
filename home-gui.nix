@@ -23,6 +23,7 @@ in
       opencloud-desktop-shell-integration-resources
       trgui-ng
       telegram-desktop
+      newsflash
     ]
     ++ (
       if isLinux then
@@ -35,6 +36,8 @@ in
           fluffychat
           zulip
           gajim
+          tuba
+          libreoffice
         ]
       else
         [
