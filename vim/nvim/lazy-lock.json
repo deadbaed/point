@@ -11,6 +11,7 @@
   "gitsigns.nvim": { "branch": "main", "commit": "dc7698f932792a764d3db95fedee26c38e728355" },
   "hlchunk.nvim": { "branch": "main", "commit": "4ddc056e4ca45f1c7dc6aa21935df710b263b1aa" },
   "inc-rename.nvim": { "branch": "main", "commit": "ddff8bd3eccedf043bd73f5bf89cf90d2d6d8105" },
+  "jj-conflict.nvim": { "branch": "main", "commit": "ccfd89b4c3673f17e5f43a01ff24cdce7c88c962" },
   "lsp-progress.nvim": { "branch": "main", "commit": "b77b6ce147b3fcf4e851f0f9ecc3d42e9fd86bf8" },
   "lspkind.nvim": { "branch": "master", "commit": "c7274c48137396526b59d86232eabcdc7fed8a32" },
   "lualine.nvim": { "branch": "master", "commit": "221ce6b2d999187044529f49da6554a92f740a96" },
