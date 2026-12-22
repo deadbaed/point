@@ -37,5 +37,15 @@ in
 
       home.packages = with pkgs; [
       ];
+
+      xdg.autostart = {
+        enable = true;
+        readOnly = true;
+        entries = [
+          "${pkgs.opencloud-desktop}/share/applications/opencloud.desktop"
+          "${pkgs.librepods}/share/applications/me.kavishdevar.librepods.desktop"
+          "${pkgs.bitwarden-desktop}/share/applications/bitwarden.desktop"
+        ];
+      };
     };
 }
