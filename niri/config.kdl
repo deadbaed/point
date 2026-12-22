@@ -662,7 +662,7 @@ binds {
 
     Mod+Shift+3 { spawn-sh "noctalia msg screenshot-fullscreen"; }
     Mod+Shift+4 { spawn-sh "noctalia msg screenshot-region"; }
-    Mod+Shift+5 { spawn-sh "noctalia msg screenshot-window"; }
+    // Mod+Shift+5 { spawn-sh "noctalia msg screenshot-window"; }
     Mod+Shift+6 { spawn-sh "noctalia msg screenshot-annotate"; }
 
     // Applications such as remote-desktop clients and software KVM switches may
