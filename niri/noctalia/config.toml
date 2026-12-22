@@ -183,6 +183,9 @@ enable_scroll = false
 show_resolution = false
 type = "raycursive/niri-displays:bar"
 
+[widget.bluetooth]
+show_label = true
+
 [widget.clock]
 format = "{:%A %F %H:%M:%S}"
 
