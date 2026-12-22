@@ -18,7 +18,7 @@ in
     [
       localsend
       tor-browser
-      resources
+      mission-center
       opencloud-desktop
       opencloud-desktop-shell-integration-resources
       trgui-ng
@@ -38,6 +38,7 @@ in
           gajim
           tuba
           libreoffice
+          gradia
         ]
       else
         [
