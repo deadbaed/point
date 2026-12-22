@@ -9,9 +9,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "5e5b88a0c8e56f291a108c2fe9934054d9745b2e",
-      "url": "https://github.com/ryantm/agenix/archive/5e5b88a0c8e56f291a108c2fe9934054d9745b2e.tar.gz",
-      "hash": "sha256-8tKjSQajD3mUND1GaAuaWTcuyUpgcGsh5V+l4ibzC7U="
+      "revision": "60b6a60f2503f93d131b74c2f7f8600dc6ffbb28",
+      "url": "https://github.com/ryantm/agenix/archive/60b6a60f2503f93d131b74c2f7f8600dc6ffbb28.tar.gz",
+      "hash": "sha256-yPlK2RCDORlzdflKxIudPZ1fspEGTvHxrdUl54R1mOk="
     },
     "catppuccin-bat": {
       "type": "Git",
@@ -48,9 +48,9 @@
       },
       "branch": "release-26.11",
       "submodules": false,
-      "revision": "475da2fb56cd614867ca5609822d0423463df245",
-      "url": "https://github.com/nix-community/home-manager/archive/475da2fb56cd614867ca5609822d0423463df245.tar.gz",
-      "hash": "sha256-GMsuhRbsixRg99kZt8tELXirgzTHQw5YYjYPiJDjjvE="
+      "revision": "9119e111003c5f7bacaf5c51e554f93d8c32f1f1",
+      "url": "https://github.com/nix-community/home-manager/archive/9119e111003c5f7bacaf5c51e554f93d8c32f1f1.tar.gz",
+      "hash": "sha256-vJwVuPSAgaguvZVio39P/dAYZvXuGq5iHJxAwUh1TF8="
     },
     "nix-darwin": {
       "type": "Git",
@@ -61,30 +61,30 @@
       },
       "branch": "nix-darwin-26.11",
       "submodules": false,
-      "revision": "79e0e2699ae38a02a723a8e845582281af79ba36",
-      "url": "https://github.com/nix-darwin/nix-darwin/archive/79e0e2699ae38a02a723a8e845582281af79ba36.tar.gz",
-      "hash": "sha256-rL+LM0aPvpwlayCez0zAubzyTWYMXF7yGZdAS7H6qOk="
+      "revision": "3b80bdb26e9ddd3fdf7490a9f5c6df329ab326b0",
+      "url": "https://github.com/nix-darwin/nix-darwin/archive/3b80bdb26e9ddd3fdf7490a9f5c6df329ab326b0.tar.gz",
+      "hash": "sha256-xLYTpGx/iC9bLz49FZn+mcreiFevgASLvqthXMpLkuE="
     },
     "nixos-26.11": {
       "type": "Channel",
       "name": "nixos-26.11",
       "artifact": "nixexprs.tar.zst",
-      "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.937.dd3cfcafd316/nixexprs.tar.zst",
-      "hash": "sha256-kTFKIqEYYC5XSV9vsMic8DpG/0cu+c0KPrglSt/AA0E="
+      "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.3221.1fbe61b5b277/nixexprs.tar.zst",
+      "hash": "sha256-KIei5/P2qnEPGGAy4bjNXmIv9kI39Ew7CAYHNIibMdo="
     },
     "nixpkgs-26.11": {
       "type": "Channel",
       "name": "nixpkgs-26.11",
       "artifact": "nixexprs.tar.zst",
-      "url": "https://releases.nixos.org/nixpkgs/26.11/nixpkgs-26.11pre1130556.a9fa3df91879/nixexprs.tar.zst",
-      "hash": "sha256-5RCZlbjoK8oUQgaTdc1FZdjNvvrT9RgpVYkoboAKxk8="
+      "url": "https://releases.nixos.org/nixpkgs/26.11/nixpkgs-26.11pre1132891.5cad52ae6d68/nixexprs.tar.zst",
+      "hash": "sha256-9MV0y58Mepob+/f9LMrAuGF+Z0k2K1SePIJoj93FmjA="
     },
     "nixpkgs-unstable": {
       "type": "Channel",
       "name": "nixpkgs-unstable",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1133810.478c8314389e/nixexprs.tar.xz",
-      "hash": "sha256-Nk+eBvdls+yiU9jMbA5oNgWcqnMhd3heBx+e1hha4UI="
+      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1144026.1e69be93f906/nixexprs.tar.xz",
+      "hash": "sha256-TqYGLvvevR9E1EF4SG3Juq2yTNZ3bhzbSDR5BchNoX4="
     }
   },
   "version": 8
