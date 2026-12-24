@@ -43,10 +43,6 @@ in
         ../../home-non-nixos.nix
         ../../personal-identities.nix
       ];
-
-      home.packages = with pkgs; [
-        pi-coding-agent # ai agent harness
-      ];
     };
 
   nix = {
