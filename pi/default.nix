@@ -52,7 +52,7 @@ in
     };
     settings = {
       "$schema" = "https://pi.dev/schemas/settings.schema.json";
-      lastChangelogVersion = "1.6.0";
+      lastChangelogVersion = lib.getVersion pkgs.pi-coding-agent;
       theme = "catppuccin-latte/catppuccin-mocha"; # provided by `pi-catppuccin`
       packages = [
         "${packages.piPlugins}/pi-catppuccin"
@@ -69,7 +69,7 @@ in
       };
       transport = "auto";
       tuiMode = "regular";
-
+      defaultProvider = "opencode-go";
     };
   };
 
