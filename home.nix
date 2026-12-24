@@ -26,6 +26,7 @@ in
     ./vim/nvim
     ./fonts.nix
     ./helix.nix
+    ./pi
   ];
 
   targets.genericLinux.enable = isLinux;
